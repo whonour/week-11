@@ -1,0 +1,501 @@
+customer_id,gender,senior_citizen,partner,dependents,tenure,phone_service,internet_service,contract,monthly_charges,total_charges,churn
+CUST1000,Male,0,Yes,No,39,Yes,DSL,Two year,97.52,3803.28,0
+CUST1001,Female,0,No,No,5,Yes,Fiber optic,Month-to-month,43.44,240.22,1
+CUST1002,Male,1,No,Yes,65,Yes,None,Month-to-month,54.51,3555.07,0
+CUST1003,Male,0,Yes,Yes,13,Yes,Fiber optic,Month-to-month,23.01,267.79,0
+CUST1004,Male,0,Yes,No,53,Yes,Fiber optic,Two year,116.15,6108.52,0
+CUST1005,Female,0,No,No,45,No,DSL,Two year,86.79,3884.0,0
+CUST1006,Male,1,No,Yes,32,Yes,Fiber optic,Month-to-month,113.32,3620.54,0
+CUST1007,Male,0,No,No,36,Yes,Fiber optic,Month-to-month,46.55,1687.51,1
+CUST1008,Male,0,No,Yes,60,No,Fiber optic,Month-to-month,81.15,4904.0,0
+CUST1009,Female,0,No,No,11,Yes,None,Month-to-month,87.85,935.97,1
+CUST1010,Male,0,Yes,Yes,63,Yes,DSL,Month-to-month,51.75,3222.8,1
+CUST1011,Male,1,Yes,No,21,Yes,DSL,Two year,104.81,2247.36,0
+CUST1012,Male,0,Yes,No,52,Yes,Fiber optic,One year,114.72,5926.24,0
+CUST1013,Male,0,No,No,55,No,Fiber optic,One year,108.49,5964.8,0
+CUST1014,Female,1,Yes,Yes,26,Yes,DSL,Two year,93.91,2450.22,0
+CUST1015,Male,0,No,Yes,68,No,DSL,One year,47.75,3251.14,0
+CUST1016,Female,0,No,No,34,Yes,DSL,Month-to-month,48.16,1596.04,1
+CUST1017,Female,0,No,No,52,No,DSL,One year,116.34,6005.38,0
+CUST1018,Female,0,Yes,No,52,Yes,Fiber optic,Month-to-month,21.03,1054.11,0
+CUST1019,Male,0,No,Yes,29,Yes,Fiber optic,One year,91.6,2664.96,0
+CUST1020,Female,1,Yes,No,38,Yes,DSL,Month-to-month,90.62,3447.99,0
+CUST1021,Male,1,No,No,42,No,DSL,One year,82.27,3428.71,0
+CUST1022,Female,1,Yes,No,21,Yes,DSL,Month-to-month,119.01,2512.99,1
+CUST1023,Female,1,Yes,Yes,42,Yes,DSL,Month-to-month,51.19,2181.99,0
+CUST1024,Female,0,No,No,13,Yes,Fiber optic,Month-to-month,54.0,656.16,0
+CUST1025,Female,0,Yes,Yes,64,Yes,None,Month-to-month,27.89,1784.77,1
+CUST1026,Female,0,Yes,Yes,17,No,Fiber optic,One year,64.28,1111.69,0
+CUST1027,Female,0,No,No,9,Yes,DSL,One year,46.1,390.13,1
+CUST1028,Female,0,No,Yes,41,Yes,Fiber optic,Month-to-month,54.34,2208.72,0
+CUST1029,Female,0,No,No,1,Yes,Fiber optic,Month-to-month,103.46,114.82,1
+CUST1030,Male,1,No,No,2,Yes,Fiber optic,Month-to-month,113.55,266.89,1
+CUST1031,Male,0,No,No,60,Yes,Fiber optic,Month-to-month,38.57,2345.19,0
+CUST1032,Female,0,Yes,No,48,Yes,DSL,Month-to-month,57.25,2756.31,0
+CUST1033,Female,0,Yes,Yes,29,Yes,DSL,Two year,112.86,3295.96,0
+CUST1034,Female,0,Yes,No,10,Yes,DSL,Month-to-month,26.18,248.28,0
+CUST1035,Male,0,No,No,58,Yes,DSL,Month-to-month,29.24,1710.02,1
+CUST1036,Female,0,No,Yes,60,Yes,DSL,Month-to-month,36.28,2173.42,1
+CUST1037,Male,0,Yes,No,21,Yes,Fiber optic,Month-to-month,79.52,1638.91,1
+CUST1038,Male,0,No,Yes,28,Yes,Fiber optic,Month-to-month,35.05,1001.57,0
+CUST1039,Male,0,No,Yes,34,Yes,Fiber optic,One year,116.81,3977.19,0
+CUST1040,Male,0,Yes,No,8,No,DSL,Month-to-month,64.67,503.22,0
+CUST1041,Male,0,No,Yes,59,No,None,Month-to-month,70.15,4179.98,1
+CUST1042,Female,1,No,No,72,Yes,None,Month-to-month,44.67,3168.33,0
+CUST1043,Female,0,No,No,49,Yes,Fiber optic,Month-to-month,67.1,3269.48,0
+CUST1044,Female,0,Yes,No,17,No,None,Month-to-month,86.19,1420.92,1
+CUST1045,Female,0,No,Yes,60,Yes,Fiber optic,Two year,95.12,5733.85,0
+CUST1046,Female,0,No,Yes,45,Yes,None,One year,95.39,4312.76,0
+CUST1047,Male,0,No,Yes,69,Yes,DSL,Month-to-month,77.79,5350.65,1
+CUST1048,Female,0,No,No,32,Yes,DSL,Month-to-month,110.44,3551.65,1
+CUST1049,Female,0,No,No,44,Yes,DSL,Month-to-month,101.74,4466.15,0
+CUST1050,Male,0,No,Yes,65,Yes,DSL,Month-to-month,95.7,6246.13,0
+CUST1051,Female,0,Yes,No,8,No,DSL,One year,25.56,199.9,1
+CUST1052,Male,0,No,Yes,72,No,Fiber optic,One year,20.69,1480.91,0
+CUST1053,Female,0,No,No,43,Yes,Fiber optic,Month-to-month,41.24,1816.79,0
+CUST1054,Male,0,Yes,No,1,Yes,Fiber optic,Month-to-month,86.35,61.44,1
+CUST1055,Female,1,No,No,51,Yes,DSL,Month-to-month,61.12,3079.16,0
+CUST1056,Female,0,No,No,24,Yes,Fiber optic,Two year,60.24,1454.21,0
+CUST1057,Male,0,No,No,24,Yes,Fiber optic,One year,108.46,2649.97,1
+CUST1058,Male,0,No,No,17,Yes,DSL,Month-to-month,109.56,1850.3,1
+CUST1059,Male,0,Yes,No,5,No,Fiber optic,Month-to-month,110.92,510.8,1
+CUST1060,Male,0,No,Yes,20,Yes,DSL,One year,51.39,1011.73,0
+CUST1061,Male,0,No,No,21,Yes,DSL,Month-to-month,89.11,1871.9,1
+CUST1062,Male,0,Yes,No,58,No,None,Month-to-month,47.16,2701.47,1
+CUST1063,Male,1,No,No,31,Yes,DSL,Month-to-month,39.06,1226.67,1
+CUST1064,Male,1,No,No,11,Yes,Fiber optic,One year,38.46,472.83,0
+CUST1065,Female,0,No,No,52,Yes,Fiber optic,Month-to-month,54.21,2814.09,1
+CUST1066,Female,0,No,No,15,Yes,Fiber optic,Month-to-month,63.0,930.47,1
+CUST1067,Male,0,Yes,No,7,Yes,DSL,Two year,103.09,711.7,1
+CUST1068,Female,0,Yes,Yes,28,Yes,DSL,Month-to-month,31.99,857.23,0
+CUST1069,Female,0,Yes,Yes,51,Yes,DSL,Month-to-month,93.49,4806.32,1
+CUST1070,Female,0,No,Yes,58,No,Fiber optic,Month-to-month,73.15,4234.18,1
+CUST1071,Female,0,Yes,Yes,5,Yes,Fiber optic,Month-to-month,48.79,232.68,1
+CUST1072,Male,0,Yes,No,5,Yes,DSL,One year,69.28,362.37,0
+CUST1073,Female,0,Yes,Yes,8,Yes,None,Month-to-month,49.99,394.12,0
+CUST1074,Male,1,No,No,64,Yes,Fiber optic,Month-to-month,79.61,5109.86,1
+CUST1075,Female,0,No,No,10,Yes,DSL,Month-to-month,63.38,589.94,1
+CUST1076,Female,0,Yes,Yes,38,Yes,Fiber optic,One year,36.44,1416.09,0
+CUST1077,Female,0,Yes,No,8,Yes,Fiber optic,One year,31.66,297.33,0
+CUST1078,Male,0,No,No,25,Yes,DSL,Month-to-month,74.67,1881.63,0
+CUST1079,Female,0,No,No,66,Yes,DSL,Month-to-month,110.24,7321.3,0
+CUST1080,Male,0,Yes,No,50,Yes,Fiber optic,One year,54.4,2685.14,0
+CUST1081,Female,0,No,No,67,Yes,Fiber optic,Month-to-month,93.3,6248.84,1
+CUST1082,Male,0,Yes,Yes,49,No,Fiber optic,One year,85.87,4217.81,0
+CUST1083,Female,0,Yes,No,36,Yes,Fiber optic,One year,113.16,4081.93,1
+CUST1084,Male,0,No,No,68,Yes,DSL,One year,102.1,6932.95,0
+CUST1085,Male,0,Yes,No,41,Yes,DSL,Month-to-month,76.66,3126.87,0
+CUST1086,Female,1,No,Yes,62,Yes,Fiber optic,Month-to-month,85.7,5276.08,0
+CUST1087,Male,0,Yes,No,10,Yes,DSL,One year,109.84,1087.57,0
+CUST1088,Female,0,No,Yes,21,Yes,DSL,Month-to-month,59.95,1225.22,1
+CUST1089,Female,0,No,Yes,36,Yes,Fiber optic,Month-to-month,52.68,1919.92,0
+CUST1090,Female,0,Yes,Yes,12,Yes,None,Two year,21.08,223.84,0
+CUST1091,Female,0,No,No,2,Yes,Fiber optic,Two year,102.66,161.18,0
+CUST1092,Female,0,Yes,No,13,Yes,Fiber optic,Month-to-month,100.1,1306.54,1
+CUST1093,Female,0,No,No,53,Yes,DSL,Month-to-month,30.45,1623.37,0
+CUST1094,Female,0,Yes,No,32,No,None,Month-to-month,77.69,2523.27,1
+CUST1095,Female,0,Yes,No,16,Yes,DSL,One year,66.4,1070.1,1
+CUST1096,Female,0,Yes,No,32,Yes,None,Two year,31.87,1004.39,0
+CUST1097,Female,0,No,No,32,Yes,None,Month-to-month,118.06,3808.22,0
+CUST1098,Female,0,No,No,11,Yes,Fiber optic,Month-to-month,41.47,460.2,1
+CUST1099,Male,0,No,Yes,10,Yes,None,Two year,26.72,225.13,1
+CUST1100,Male,0,Yes,No,15,Yes,Fiber optic,Month-to-month,79.48,1198.79,1
+CUST1101,Female,1,No,No,17,Yes,DSL,Month-to-month,93.89,1636.93,1
+CUST1102,Female,0,Yes,No,40,Yes,Fiber optic,Two year,23.24,919.23,0
+CUST1103,Female,0,No,No,18,Yes,Fiber optic,Month-to-month,85.87,1525.29,1
+CUST1104,Female,0,Yes,No,55,Yes,DSL,One year,73.23,3992.0,0
+CUST1105,Female,0,Yes,No,25,Yes,Fiber optic,Month-to-month,30.33,723.39,1
+CUST1106,Female,0,Yes,No,59,Yes,None,Month-to-month,37.25,2191.03,0
+CUST1107,Female,0,No,No,22,Yes,DSL,One year,76.8,1699.17,0
+CUST1108,Female,1,No,Yes,30,Yes,Fiber optic,Month-to-month,49.64,1447.26,0
+CUST1109,Male,0,Yes,No,44,Yes,None,Two year,113.83,5052.48,0
+CUST1110,Female,0,No,No,32,Yes,None,Month-to-month,101.87,3285.35,1
+CUST1111,Male,0,No,Yes,51,Yes,None,Month-to-month,118.36,6045.02,0
+CUST1112,Female,0,No,No,46,No,Fiber optic,Month-to-month,45.97,2147.46,1
+CUST1113,Female,0,Yes,No,21,Yes,None,Month-to-month,116.97,2414.39,1
+CUST1114,Male,1,Yes,No,32,Yes,Fiber optic,Month-to-month,63.12,2017.52,0
+CUST1115,Female,0,No,Yes,39,Yes,DSL,Month-to-month,54.75,2148.26,1
+CUST1116,Male,1,Yes,No,12,Yes,Fiber optic,Month-to-month,25.03,333.23,1
+CUST1117,Female,1,Yes,No,47,Yes,Fiber optic,Month-to-month,25.28,1216.51,1
+CUST1118,Female,0,No,Yes,18,Yes,DSL,One year,89.2,1583.31,0
+CUST1119,Male,0,No,Yes,21,No,Fiber optic,One year,65.79,1425.68,1
+CUST1120,Female,0,Yes,No,13,Yes,Fiber optic,One year,42.65,516.88,0
+CUST1121,Male,0,Yes,Yes,21,Yes,DSL,Month-to-month,81.4,1746.91,1
+CUST1122,Female,0,No,No,8,No,Fiber optic,Month-to-month,45.29,409.41,0
+CUST1123,Male,0,Yes,No,46,Yes,Fiber optic,One year,77.76,3544.68,1
+CUST1124,Male,0,Yes,Yes,7,Yes,Fiber optic,Month-to-month,55.92,413.65,0
+CUST1125,Female,0,Yes,No,23,Yes,DSL,Month-to-month,102.36,2308.31,0
+CUST1126,Female,1,No,No,22,Yes,DSL,One year,102.07,2236.08,1
+CUST1127,Male,0,No,No,22,Yes,DSL,One year,67.74,1491.91,0
+CUST1128,Female,1,Yes,No,29,No,None,Month-to-month,55.08,1605.38,0
+CUST1129,Female,0,Yes,No,13,Yes,DSL,Month-to-month,56.26,774.97,1
+CUST1130,Female,0,Yes,Yes,2,Yes,Fiber optic,One year,100.57,218.37,0
+CUST1131,Male,0,No,No,29,Yes,DSL,Month-to-month,52.82,1529.91,0
+CUST1132,Male,0,Yes,No,52,Yes,DSL,One year,40.91,2158.29,0
+CUST1133,Male,1,Yes,Yes,27,No,Fiber optic,One year,28.47,813.74,0
+CUST1134,Male,0,No,No,50,Yes,Fiber optic,One year,66.67,3285.71,0
+CUST1135,Male,1,Yes,No,23,Yes,DSL,Month-to-month,68.21,1617.08,1
+CUST1136,Male,0,No,No,44,Yes,Fiber optic,Month-to-month,104.09,4538.57,0
+CUST1137,Male,0,Yes,Yes,22,Yes,DSL,One year,42.12,958.08,0
+CUST1138,Male,0,Yes,No,43,Yes,Fiber optic,One year,58.1,2476.33,0
+CUST1139,Male,1,Yes,No,37,Yes,Fiber optic,One year,100.84,3694.3,0
+CUST1140,Female,1,No,Yes,61,Yes,DSL,Month-to-month,102.36,6237.95,1
+CUST1141,Male,0,No,Yes,56,Yes,DSL,Month-to-month,58.46,3288.16,0
+CUST1142,Female,0,No,Yes,3,Yes,DSL,Two year,65.91,185.83,0
+CUST1143,Female,0,Yes,No,63,Yes,None,One year,50.33,3126.25,0
+CUST1144,Female,0,No,No,19,Yes,None,Two year,113.26,2161.89,0
+CUST1145,Male,1,Yes,No,23,Yes,DSL,One year,31.86,773.02,0
+CUST1146,Male,1,Yes,No,29,Yes,Fiber optic,Month-to-month,113.37,3276.05,0
+CUST1147,Male,0,No,Yes,30,Yes,DSL,One year,88.39,2623.33,0
+CUST1148,Male,0,Yes,No,39,Yes,DSL,Two year,73.16,2847.5,1
+CUST1149,Female,0,Yes,No,25,Yes,Fiber optic,Month-to-month,23.27,536.59,1
+CUST1150,Male,0,Yes,Yes,8,Yes,None,One year,67.56,572.53,0
+CUST1151,Male,1,Yes,Yes,58,Yes,None,Month-to-month,60.77,3557.29,0
+CUST1152,Male,0,Yes,Yes,16,No,Fiber optic,Month-to-month,36.12,586.72,1
+CUST1153,Male,1,No,No,72,Yes,DSL,One year,85.64,6151.39,0
+CUST1154,Male,0,Yes,No,1,Yes,Fiber optic,Month-to-month,117.12,147.1,0
+CUST1155,Female,1,No,No,5,Yes,DSL,Month-to-month,76.22,386.57,1
+CUST1156,Male,0,No,No,3,Yes,Fiber optic,Month-to-month,91.48,307.03,0
+CUST1157,Female,0,Yes,No,65,Yes,DSL,Month-to-month,26.85,1758.4,0
+CUST1158,Male,1,Yes,No,4,Yes,Fiber optic,Month-to-month,61.77,275.52,0
+CUST1159,Female,0,Yes,No,64,No,DSL,Month-to-month,31.64,2034.82,0
+CUST1160,Male,0,No,Yes,10,Yes,DSL,Two year,81.28,804.21,1
+CUST1161,Male,1,Yes,Yes,21,No,None,Month-to-month,113.85,2436.64,1
+CUST1162,Female,1,No,Yes,46,Yes,DSL,Month-to-month,86.18,3968.39,1
+CUST1163,Female,0,Yes,Yes,27,Yes,Fiber optic,Month-to-month,27.68,757.87,0
+CUST1164,Female,0,No,No,66,No,DSL,One year,55.47,3633.07,0
+CUST1165,Male,0,Yes,No,41,Yes,DSL,Month-to-month,75.07,3090.44,1
+CUST1166,Female,0,Yes,Yes,13,Yes,DSL,One year,60.32,791.32,1
+CUST1167,Male,0,No,Yes,9,Yes,DSL,One year,103.36,898.72,1
+CUST1168,Male,0,No,No,36,Yes,Fiber optic,One year,101.47,3608.88,0
+CUST1169,Female,0,Yes,No,58,Yes,DSL,Month-to-month,81.18,4718.88,1
+CUST1170,Female,0,No,No,54,Yes,None,One year,57.35,3123.27,0
+CUST1171,Male,0,No,No,12,Yes,Fiber optic,Month-to-month,45.53,548.7,1
+CUST1172,Male,0,No,Yes,14,Yes,Fiber optic,Two year,30.59,400.94,0
+CUST1173,Female,0,No,Yes,34,Yes,Fiber optic,One year,55.49,1903.31,0
+CUST1174,Female,0,Yes,No,53,Yes,Fiber optic,Month-to-month,61.32,3207.97,0
+CUST1175,Female,0,Yes,No,20,Yes,Fiber optic,Month-to-month,87.58,1745.78,1
+CUST1176,Male,0,Yes,Yes,16,Yes,DSL,Month-to-month,85.82,1339.46,0
+CUST1177,Male,1,No,No,70,Yes,DSL,One year,27.01,1859.15,1
+CUST1178,Male,0,No,No,56,Yes,Fiber optic,Month-to-month,59.53,3303.91,0
+CUST1179,Male,0,Yes,No,58,Yes,None,Month-to-month,38.18,2203.11,0
+CUST1180,Male,0,Yes,No,4,Yes,Fiber optic,Month-to-month,35.68,97.84,1
+CUST1181,Male,0,No,No,4,Yes,Fiber optic,One year,102.73,400.7,0
+CUST1182,Female,0,No,No,20,Yes,Fiber optic,One year,24.19,484.97,0
+CUST1183,Male,0,No,No,10,Yes,Fiber optic,One year,61.92,617.53,0
+CUST1184,Male,0,Yes,Yes,24,Yes,Fiber optic,One year,36.82,871.96,0
+CUST1185,Male,0,Yes,Yes,26,Yes,DSL,Month-to-month,107.93,2840.09,1
+CUST1186,Female,0,Yes,No,37,Yes,Fiber optic,Month-to-month,75.7,2765.43,0
+CUST1187,Male,1,No,No,54,Yes,DSL,One year,43.14,2330.13,1
+CUST1188,Male,0,Yes,Yes,21,Yes,DSL,Month-to-month,70.24,1431.24,1
+CUST1189,Female,0,No,No,38,No,Fiber optic,Month-to-month,93.15,3496.82,0
+CUST1190,Male,0,Yes,No,46,No,DSL,Month-to-month,115.81,5334.65,1
+CUST1191,Male,1,No,Yes,4,Yes,DSL,Month-to-month,42.04,174.76,1
+CUST1192,Male,0,No,No,60,Yes,DSL,Month-to-month,108.62,6555.0,0
+CUST1193,Male,0,No,No,57,Yes,None,Two year,113.43,6471.3,1
+CUST1194,Male,1,Yes,No,45,Yes,Fiber optic,Month-to-month,111.64,5069.78,0
+CUST1195,Female,1,Yes,Yes,20,Yes,Fiber optic,Month-to-month,83.54,1625.67,0
+CUST1196,Female,1,Yes,No,17,Yes,Fiber optic,Month-to-month,82.98,1370.46,1
+CUST1197,Female,0,No,No,71,Yes,Fiber optic,One year,60.32,4237.13,0
+CUST1198,Male,0,No,No,4,Yes,DSL,Month-to-month,95.24,349.49,1
+CUST1199,Male,0,No,No,14,Yes,Fiber optic,Two year,73.13,1027.95,0
+CUST1200,Male,0,No,No,3,Yes,Fiber optic,Two year,87.74,277.78,0
+CUST1201,Female,0,No,No,58,Yes,Fiber optic,Month-to-month,62.85,3599.86,0
+CUST1202,Male,0,Yes,No,55,No,DSL,Two year,93.15,5167.85,0
+CUST1203,Male,1,No,No,4,Yes,Fiber optic,Two year,102.45,444.02,0
+CUST1204,Female,0,Yes,Yes,24,Yes,Fiber optic,One year,34.64,811.02,0
+CUST1205,Male,0,Yes,No,34,Yes,DSL,One year,103.29,3469.58,0
+CUST1206,Female,0,No,No,30,Yes,Fiber optic,Month-to-month,74.03,2187.89,0
+CUST1207,Female,0,Yes,No,19,Yes,DSL,Month-to-month,104.47,1947.62,0
+CUST1208,Female,0,Yes,Yes,31,Yes,DSL,Month-to-month,63.13,1919.36,0
+CUST1209,Male,0,No,No,60,Yes,Fiber optic,Month-to-month,57.9,3475.86,0
+CUST1210,Male,0,Yes,No,60,Yes,DSL,Two year,111.51,6665.18,0
+CUST1211,Male,0,No,No,19,Yes,Fiber optic,Month-to-month,45.12,843.09,1
+CUST1212,Male,0,Yes,Yes,49,Yes,Fiber optic,One year,104.42,5165.53,1
+CUST1213,Male,0,Yes,No,63,Yes,DSL,One year,68.4,4327.63,0
+CUST1214,Male,1,Yes,No,22,Yes,None,Two year,71.41,1615.92,1
+CUST1215,Male,0,Yes,Yes,24,Yes,DSL,Two year,50.85,1184.66,0
+CUST1216,Female,0,No,No,30,No,DSL,Month-to-month,77.3,2307.21,1
+CUST1217,Male,1,Yes,No,58,Yes,DSL,Month-to-month,52.52,3051.63,0
+CUST1218,Female,0,No,No,31,Yes,DSL,Month-to-month,23.93,699.51,1
+CUST1219,Male,1,No,No,64,Yes,DSL,Month-to-month,47.2,2971.22,1
+CUST1220,Male,0,No,No,19,Yes,Fiber optic,Month-to-month,20.64,409.2,1
+CUST1221,Male,1,No,No,48,Yes,None,Month-to-month,117.84,5670.5,0
+CUST1222,Female,0,No,No,45,Yes,DSL,One year,116.57,5236.73,0
+CUST1223,Female,1,Yes,No,55,No,Fiber optic,Month-to-month,59.52,3272.56,1
+CUST1224,Female,0,Yes,No,55,Yes,Fiber optic,Month-to-month,92.84,5097.74,0
+CUST1225,Female,1,Yes,No,18,Yes,Fiber optic,One year,54.58,934.84,0
+CUST1226,Male,0,No,No,63,Yes,Fiber optic,Month-to-month,87.11,5471.47,1
+CUST1227,Female,0,Yes,No,47,Yes,DSL,Month-to-month,100.54,4693.09,0
+CUST1228,Male,1,No,No,57,Yes,DSL,One year,114.68,6496.6,1
+CUST1229,Male,0,No,No,45,Yes,Fiber optic,One year,60.02,2746.57,0
+CUST1230,Female,0,Yes,No,33,Yes,Fiber optic,One year,98.33,3254.83,0
+CUST1231,Female,0,No,Yes,17,Yes,DSL,Month-to-month,46.59,814.9,0
+CUST1232,Female,0,Yes,No,70,Yes,DSL,One year,119.03,8313.64,0
+CUST1233,Female,0,Yes,Yes,4,No,None,One year,22.58,79.63,0
+CUST1234,Female,0,No,No,20,Yes,Fiber optic,Month-to-month,80.35,1580.69,1
+CUST1235,Female,1,No,No,47,No,None,One year,85.95,3999.35,0
+CUST1236,Female,0,No,No,15,Yes,Fiber optic,Two year,88.8,1299.9,1
+CUST1237,Female,0,Yes,No,70,No,DSL,Month-to-month,32.04,2272.55,1
+CUST1238,Male,1,Yes,No,47,Yes,Fiber optic,Month-to-month,113.85,5368.7,0
+CUST1239,Female,1,No,No,9,Yes,Fiber optic,Two year,38.12,347.77,0
+CUST1240,Female,0,No,Yes,16,No,DSL,One year,82.28,1313.99,1
+CUST1241,Male,0,No,No,69,Yes,Fiber optic,Month-to-month,42.27,2958.87,0
+CUST1242,Female,0,Yes,Yes,61,No,Fiber optic,One year,50.72,3051.19,0
+CUST1243,Male,0,No,Yes,10,Yes,DSL,Month-to-month,74.65,724.56,1
+CUST1244,Male,0,Yes,No,50,Yes,Fiber optic,Month-to-month,61.72,3070.99,1
+CUST1245,Female,0,Yes,No,3,Yes,Fiber optic,Month-to-month,36.02,136.3,0
+CUST1246,Male,0,No,No,70,Yes,None,Two year,37.09,2645.55,0
+CUST1247,Male,0,Yes,No,51,Yes,DSL,Two year,61.81,3126.38,1
+CUST1248,Male,1,No,No,19,Yes,DSL,Month-to-month,95.73,1856.3,1
+CUST1249,Male,1,Yes,No,42,Yes,Fiber optic,Month-to-month,109.8,4644.66,0
+CUST1250,Female,0,Yes,No,35,Yes,DSL,Month-to-month,28.41,966.82,1
+CUST1251,Male,0,No,No,46,Yes,Fiber optic,Two year,59.31,2718.19,0
+CUST1252,Female,0,No,Yes,26,Yes,Fiber optic,Two year,30.02,771.49,0
+CUST1253,Male,1,No,No,69,Yes,DSL,One year,21.66,1542.36,1
+CUST1254,Male,0,No,No,64,Yes,Fiber optic,One year,86.17,5482.97,0
+CUST1255,Male,0,No,No,37,Yes,Fiber optic,One year,80.24,2998.8,0
+CUST1256,Male,1,No,No,49,Yes,DSL,Month-to-month,36.3,1762.12,1
+CUST1257,Female,1,No,No,21,Yes,None,Month-to-month,43.38,934.07,0
+CUST1258,Female,1,Yes,No,64,Yes,Fiber optic,Month-to-month,22.37,1423.68,0
+CUST1259,Male,0,No,No,5,No,Fiber optic,One year,103.49,525.29,0
+CUST1260,Male,0,Yes,No,70,Yes,Fiber optic,One year,117.47,8256.16,0
+CUST1261,Female,0,No,No,4,Yes,Fiber optic,Month-to-month,33.55,164.62,0
+CUST1262,Male,1,No,No,39,Yes,None,Two year,43.15,1719.49,0
+CUST1263,Male,1,Yes,Yes,35,Yes,Fiber optic,Month-to-month,106.84,3695.36,1
+CUST1264,Male,0,No,Yes,1,Yes,Fiber optic,Month-to-month,112.65,131.86,1
+CUST1265,Female,0,No,Yes,24,Yes,Fiber optic,One year,61.96,1451.04,0
+CUST1266,Female,0,Yes,No,57,Yes,DSL,One year,25.06,1420.0,0
+CUST1267,Female,1,No,No,70,Yes,Fiber optic,One year,23.94,1680.66,0
+CUST1268,Male,1,No,Yes,41,No,DSL,Month-to-month,77.39,3163.26,0
+CUST1269,Male,0,Yes,No,54,No,DSL,Month-to-month,59.29,3203.62,0
+CUST1270,Female,0,No,Yes,46,Yes,DSL,One year,22.87,1101.67,0
+CUST1271,Female,0,Yes,No,60,Yes,None,Month-to-month,78.33,4663.32,1
+CUST1272,Female,1,No,No,60,Yes,Fiber optic,Month-to-month,21.13,1285.35,0
+CUST1273,Female,1,No,Yes,57,Yes,Fiber optic,One year,98.74,5617.78,0
+CUST1274,Male,1,No,No,31,Yes,Fiber optic,Month-to-month,50.64,1533.14,1
+CUST1275,Female,0,No,Yes,24,Yes,Fiber optic,One year,24.03,542.59,1
+CUST1276,Male,0,No,Yes,36,Yes,None,One year,78.84,2883.17,1
+CUST1277,Female,0,No,No,30,Yes,Fiber optic,Month-to-month,59.77,1831.06,0
+CUST1278,Male,0,Yes,No,24,Yes,DSL,Month-to-month,117.38,2857.82,1
+CUST1279,Female,1,No,No,30,No,DSL,One year,74.42,2281.75,1
+CUST1280,Female,1,Yes,No,7,No,Fiber optic,One year,47.52,303.47,0
+CUST1281,Female,1,No,No,35,Yes,Fiber optic,One year,90.94,3168.44,0
+CUST1282,Female,1,Yes,No,55,Yes,DSL,One year,47.15,2610.17,0
+CUST1283,Male,0,Yes,Yes,14,No,DSL,One year,110.42,1544.26,0
+CUST1284,Female,0,Yes,No,10,Yes,Fiber optic,Two year,57.47,566.54,0
+CUST1285,Male,1,No,Yes,16,Yes,DSL,Month-to-month,74.99,1185.62,1
+CUST1286,Male,1,Yes,Yes,54,Yes,Fiber optic,Month-to-month,25.06,1362.62,0
+CUST1287,Male,0,No,No,70,Yes,None,Month-to-month,62.61,4390.26,0
+CUST1288,Male,0,Yes,Yes,44,Yes,Fiber optic,Month-to-month,103.24,4508.71,1
+CUST1289,Female,0,Yes,No,45,No,DSL,Month-to-month,100.56,4522.37,0
+CUST1290,Male,1,No,No,56,No,Fiber optic,Month-to-month,42.43,2381.43,1
+CUST1291,Male,0,No,Yes,57,Yes,Fiber optic,Two year,42.61,2435.8,1
+CUST1292,Male,0,Yes,No,21,Yes,Fiber optic,Month-to-month,101.73,2107.34,0
+CUST1293,Female,0,No,Yes,68,No,None,Month-to-month,113.04,7710.95,0
+CUST1294,Female,0,No,No,50,Yes,DSL,Month-to-month,29.54,1429.52,1
+CUST1295,Female,0,No,No,33,No,Fiber optic,Month-to-month,65.01,2130.81,1
+CUST1296,Female,0,Yes,No,7,Yes,Fiber optic,Month-to-month,53.75,404.27,0
+CUST1297,Male,0,Yes,No,70,Yes,Fiber optic,Month-to-month,107.07,7501.29,1
+CUST1298,Male,0,No,Yes,15,Yes,DSL,Month-to-month,28.35,401.37,0
+CUST1299,Female,0,Yes,No,32,Yes,Fiber optic,One year,41.11,1335.02,0
+CUST1300,Male,0,No,No,20,Yes,Fiber optic,Two year,95.25,1911.74,0
+CUST1301,Male,1,No,No,15,Yes,DSL,Two year,25.13,406.57,0
+CUST1302,Male,0,No,No,48,Yes,DSL,One year,69.25,3347.5,0
+CUST1303,Female,0,No,No,71,Yes,Fiber optic,Month-to-month,64.21,4569.92,1
+CUST1304,Female,1,No,Yes,21,Yes,DSL,Two year,53.44,1121.06,0
+CUST1305,Male,0,Yes,Yes,42,No,DSL,Two year,59.46,2460.64,0
+CUST1306,Female,0,No,No,26,No,DSL,Month-to-month,72.99,1873.87,1
+CUST1307,Female,0,Yes,No,14,Yes,Fiber optic,One year,36.14,497.87,0
+CUST1308,Female,0,No,No,57,Yes,Fiber optic,Month-to-month,77.2,4410.33,0
+CUST1309,Female,0,No,No,37,Yes,Fiber optic,One year,100.54,3721.35,0
+CUST1310,Female,0,No,No,58,Yes,DSL,Two year,96.02,5547.98,1
+CUST1311,Male,0,No,Yes,21,No,Fiber optic,Month-to-month,35.39,693.84,1
+CUST1312,Female,0,No,No,69,Yes,Fiber optic,Two year,34.92,2409.1,1
+CUST1313,Male,0,Yes,Yes,3,Yes,Fiber optic,One year,46.82,119.02,0
+CUST1314,Male,0,Yes,No,37,No,None,Two year,56.11,2099.53,0
+CUST1315,Female,0,No,No,49,Yes,DSL,Month-to-month,60.85,2934.04,1
+CUST1316,Male,0,Yes,No,19,Yes,Fiber optic,One year,87.97,1679.91,0
+CUST1317,Male,0,Yes,Yes,12,No,DSL,Month-to-month,25.67,352.19,1
+CUST1318,Male,1,Yes,No,61,Yes,Fiber optic,Month-to-month,23.47,1399.11,0
+CUST1319,Female,0,Yes,No,41,No,DSL,Month-to-month,59.19,2423.95,1
+CUST1320,Female,0,Yes,No,33,Yes,DSL,Two year,89.72,2919.9,0
+CUST1321,Male,0,Yes,Yes,50,Yes,DSL,One year,39.34,1979.57,0
+CUST1322,Female,0,Yes,No,68,Yes,Fiber optic,Two year,84.15,5727.25,0
+CUST1323,Female,0,Yes,No,71,No,DSL,Two year,45.98,3255.32,0
+CUST1324,Female,1,No,Yes,33,Yes,Fiber optic,Month-to-month,108.61,3586.27,0
+CUST1325,Female,1,Yes,Yes,24,Yes,Fiber optic,Month-to-month,109.57,2669.34,1
+CUST1326,Male,0,Yes,Yes,61,Yes,DSL,Month-to-month,49.73,3003.16,1
+CUST1327,Male,1,No,No,61,Yes,Fiber optic,Month-to-month,43.0,2575.26,1
+CUST1328,Female,0,Yes,No,28,Yes,DSL,Month-to-month,61.13,1747.81,1
+CUST1329,Female,0,No,No,58,Yes,Fiber optic,Month-to-month,44.05,2562.61,0
+CUST1330,Male,0,No,Yes,43,Yes,Fiber optic,Month-to-month,87.24,3790.39,1
+CUST1331,Male,1,Yes,No,41,Yes,DSL,Month-to-month,102.61,4216.7,1
+CUST1332,Female,0,Yes,No,39,Yes,DSL,Month-to-month,87.31,3436.11,1
+CUST1333,Male,0,No,No,49,Yes,DSL,Month-to-month,102.44,5012.53,0
+CUST1334,Female,0,No,No,17,Yes,None,Two year,59.7,1039.89,0
+CUST1335,Female,0,No,Yes,70,No,Fiber optic,One year,35.63,2535.4,0
+CUST1336,Male,0,No,No,70,Yes,Fiber optic,Two year,93.8,6573.21,0
+CUST1337,Male,0,Yes,No,65,No,Fiber optic,Month-to-month,56.05,3611.33,0
+CUST1338,Female,0,No,No,5,Yes,DSL,Month-to-month,87.13,412.53,1
+CUST1339,Female,0,Yes,No,2,Yes,Fiber optic,One year,47.06,63.98,0
+CUST1340,Male,0,No,No,22,Yes,Fiber optic,Month-to-month,28.12,593.33,0
+CUST1341,Female,0,No,No,57,Yes,DSL,Month-to-month,119.26,6778.46,1
+CUST1342,Male,0,No,Yes,66,Yes,DSL,Month-to-month,35.62,2356.43,0
+CUST1343,Female,0,No,Yes,16,Yes,DSL,Month-to-month,118.84,1910.24,1
+CUST1344,Male,1,Yes,No,51,Yes,Fiber optic,Month-to-month,117.73,5996.88,1
+CUST1345,Male,0,Yes,No,39,Yes,None,Month-to-month,99.38,3887.36,1
+CUST1346,Male,0,Yes,Yes,40,Yes,DSL,One year,85.94,3395.76,0
+CUST1347,Female,0,Yes,Yes,38,Yes,Fiber optic,Month-to-month,77.78,2914.42,1
+CUST1348,Female,0,No,Yes,60,Yes,DSL,Month-to-month,106.61,6363.78,1
+CUST1349,Male,0,Yes,No,59,Yes,None,One year,48.94,2889.27,0
+CUST1350,Female,0,Yes,Yes,10,Yes,DSL,Month-to-month,66.77,639.1,1
+CUST1351,Male,0,No,No,64,Yes,Fiber optic,Month-to-month,81.94,5222.49,1
+CUST1352,Male,0,No,Yes,63,Yes,Fiber optic,Two year,61.12,3840.59,0
+CUST1353,Female,0,No,No,49,Yes,Fiber optic,Month-to-month,62.75,3105.94,1
+CUST1354,Female,0,No,Yes,64,Yes,Fiber optic,Month-to-month,53.03,3345.31,0
+CUST1355,Male,0,Yes,No,32,Yes,DSL,Month-to-month,76.42,2460.38,0
+CUST1356,Female,0,Yes,Yes,7,Yes,DSL,Month-to-month,105.06,752.31,1
+CUST1357,Female,0,No,No,21,Yes,DSL,Month-to-month,40.15,873.02,1
+CUST1358,Male,0,No,Yes,20,Yes,DSL,One year,113.44,2312.08,0
+CUST1359,Male,0,Yes,No,26,Yes,Fiber optic,Month-to-month,88.91,2263.67,1
+CUST1360,Female,0,No,No,68,Yes,DSL,Month-to-month,102.33,6923.82,0
+CUST1361,Male,0,Yes,No,15,No,DSL,Month-to-month,75.62,1172.92,1
+CUST1362,Male,0,Yes,No,14,Yes,Fiber optic,Month-to-month,97.95,1367.15,1
+CUST1363,Female,0,No,No,27,No,None,One year,21.62,590.2,0
+CUST1364,Male,1,No,No,40,Yes,Fiber optic,Month-to-month,101.84,4089.9,0
+CUST1365,Male,1,No,No,58,Yes,DSL,Month-to-month,24.01,1410.49,0
+CUST1366,Female,0,Yes,No,28,Yes,DSL,Month-to-month,108.99,3094.89,1
+CUST1367,Female,0,No,No,26,Yes,None,Month-to-month,119.2,3148.89,0
+CUST1368,Male,1,Yes,No,63,Yes,DSL,Month-to-month,49.41,3134.85,1
+CUST1369,Male,0,Yes,No,66,Yes,DSL,One year,41.03,2686.7,1
+CUST1370,Female,0,No,No,25,Yes,Fiber optic,Month-to-month,96.54,2451.48,0
+CUST1371,Female,0,No,Yes,3,Yes,Fiber optic,Month-to-month,45.3,90.82,1
+CUST1372,Female,0,No,No,72,Yes,Fiber optic,Month-to-month,106.56,7645.43,1
+CUST1373,Female,0,No,No,44,Yes,DSL,One year,30.28,1372.06,0
+CUST1374,Male,0,No,Yes,42,Yes,DSL,Month-to-month,32.6,1344.82,0
+CUST1375,Female,0,No,No,6,Yes,None,One year,117.92,679.59,0
+CUST1376,Female,0,Yes,Yes,39,Yes,DSL,One year,87.38,3371.63,1
+CUST1377,Male,0,Yes,No,52,No,Fiber optic,Two year,104.69,5479.79,0
+CUST1378,Female,0,Yes,Yes,23,Yes,Fiber optic,Month-to-month,52.43,1205.9,0
+CUST1379,Male,0,Yes,No,50,No,Fiber optic,Month-to-month,87.65,4399.99,1
+CUST1380,Female,0,No,No,43,Yes,DSL,One year,79.42,3388.97,0
+CUST1381,Female,1,No,No,19,Yes,DSL,Two year,80.32,1551.88,0
+CUST1382,Female,0,Yes,No,69,Yes,Fiber optic,Two year,88.25,6115.25,1
+CUST1383,Male,0,Yes,No,51,Yes,Fiber optic,Month-to-month,77.54,3935.8,0
+CUST1384,Male,0,No,No,11,No,None,Month-to-month,62.91,683.08,0
+CUST1385,Female,0,Yes,Yes,12,Yes,DSL,Month-to-month,47.59,542.05,1
+CUST1386,Male,0,No,No,8,Yes,DSL,One year,96.86,822.54,0
+CUST1387,Male,0,No,Yes,24,Yes,None,Month-to-month,42.63,1037.68,1
+CUST1388,Male,0,No,No,41,Yes,Fiber optic,Month-to-month,89.24,3702.29,0
+CUST1389,Male,0,No,No,36,No,Fiber optic,One year,43.33,1540.22,0
+CUST1390,Male,0,No,No,72,Yes,DSL,Month-to-month,82.53,5970.35,1
+CUST1391,Male,0,Yes,No,55,Yes,Fiber optic,Two year,94.71,5235.64,0
+CUST1392,Female,0,No,No,9,Yes,Fiber optic,Month-to-month,41.87,396.0,1
+CUST1393,Female,0,No,No,47,Yes,Fiber optic,Month-to-month,25.99,1268.09,0
+CUST1394,Male,0,Yes,Yes,15,Yes,Fiber optic,Month-to-month,33.1,485.86,0
+CUST1395,Female,1,No,No,48,Yes,DSL,One year,80.6,3831.87,0
+CUST1396,Female,0,No,Yes,42,Yes,Fiber optic,Month-to-month,104.94,4424.65,1
+CUST1397,Female,0,No,No,60,Yes,DSL,Month-to-month,24.5,1492.93,0
+CUST1398,Female,0,No,No,70,Yes,Fiber optic,Two year,93.42,6546.91,0
+CUST1399,Male,0,No,No,12,Yes,None,Month-to-month,54.13,620.24,1
+CUST1400,Female,0,No,Yes,2,Yes,DSL,Month-to-month,67.85,136.15,0
+CUST1401,Female,0,No,No,7,Yes,Fiber optic,Month-to-month,112.89,771.45,1
+CUST1402,Male,0,No,Yes,3,Yes,DSL,Month-to-month,53.2,152.35,1
+CUST1403,Male,0,No,No,3,Yes,Fiber optic,One year,66.53,214.11,0
+CUST1404,Female,0,No,Yes,27,Yes,None,Month-to-month,21.37,601.51,1
+CUST1405,Female,0,No,No,40,Yes,DSL,Month-to-month,28.16,1099.62,0
+CUST1406,Female,0,Yes,No,33,Yes,DSL,Month-to-month,45.86,1503.91,0
+CUST1407,Female,0,No,No,1,Yes,Fiber optic,One year,22.79,-0.29,0
+CUST1408,Female,0,No,No,8,Yes,DSL,Month-to-month,83.14,634.98,1
+CUST1409,Female,0,Yes,No,32,Yes,Fiber optic,Month-to-month,62.64,2032.82,1
+CUST1410,Male,0,No,No,48,Yes,None,Month-to-month,74.81,3631.81,1
+CUST1411,Female,1,Yes,No,4,Yes,Fiber optic,Month-to-month,37.46,136.86,1
+CUST1412,Female,0,Yes,No,70,Yes,DSL,Month-to-month,49.59,3496.43,0
+CUST1413,Male,0,No,No,19,Yes,Fiber optic,Month-to-month,86.38,1680.92,1
+CUST1414,Male,0,Yes,No,32,Yes,Fiber optic,One year,116.53,3763.57,0
+CUST1415,Male,0,No,No,9,Yes,DSL,Month-to-month,25.04,193.64,1
+CUST1416,Male,0,No,Yes,12,Yes,Fiber optic,Two year,109.04,1354.11,1
+CUST1417,Female,0,No,No,11,Yes,Fiber optic,Two year,77.69,842.26,1
+CUST1418,Female,0,Yes,Yes,46,Yes,Fiber optic,Month-to-month,76.39,3497.86,1
+CUST1419,Female,0,Yes,No,16,Yes,DSL,Month-to-month,70.03,1076.72,0
+CUST1420,Female,0,No,No,1,Yes,Fiber optic,Month-to-month,26.94,25.56,0
+CUST1421,Female,1,No,No,63,Yes,DSL,One year,28.99,1787.27,0
+CUST1422,Female,0,No,No,21,Yes,DSL,Month-to-month,80.09,1656.74,1
+CUST1423,Male,0,Yes,No,30,Yes,Fiber optic,Month-to-month,54.1,1604.69,1
+CUST1424,Female,0,No,No,13,Yes,Fiber optic,Month-to-month,111.73,1483.37,1
+CUST1425,Male,1,No,No,34,Yes,DSL,One year,60.66,2099.99,0
+CUST1426,Male,0,No,Yes,4,Yes,DSL,One year,34.33,117.57,1
+CUST1427,Female,0,Yes,No,28,Yes,DSL,Month-to-month,91.47,2597.03,0
+CUST1428,Male,1,No,Yes,59,Yes,DSL,One year,49.34,2946.78,0
+CUST1429,Female,1,No,No,27,No,DSL,Month-to-month,72.55,1985.32,1
+CUST1430,Male,1,No,No,69,Yes,DSL,Month-to-month,89.78,6159.49,0
+CUST1431,Female,0,Yes,No,25,No,Fiber optic,Two year,110.03,2769.78,0
+CUST1432,Male,0,No,No,3,Yes,Fiber optic,Month-to-month,99.22,342.16,0
+CUST1433,Female,0,No,No,68,No,Fiber optic,Month-to-month,87.64,5977.77,1
+CUST1434,Female,1,Yes,Yes,25,Yes,Fiber optic,Month-to-month,87.96,2182.16,0
+CUST1435,Female,0,No,No,20,Yes,DSL,Two year,114.59,2291.86,0
+CUST1436,Female,0,No,No,34,Yes,None,One year,49.58,1700.29,0
+CUST1437,Female,0,Yes,No,26,Yes,Fiber optic,One year,20.11,523.92,1
+CUST1438,Male,0,Yes,No,5,Yes,Fiber optic,One year,47.2,198.0,0
+CUST1439,Male,0,No,No,61,Yes,Fiber optic,Month-to-month,41.79,2530.4,0
+CUST1440,Male,0,Yes,Yes,9,Yes,None,Month-to-month,86.18,805.86,1
+CUST1441,Female,0,No,No,50,Yes,Fiber optic,Month-to-month,83.37,4204.64,0
+CUST1442,Male,0,Yes,No,6,Yes,DSL,Month-to-month,79.35,439.83,0
+CUST1443,Female,0,No,Yes,60,Yes,Fiber optic,Month-to-month,21.62,1342.44,0
+CUST1444,Female,0,Yes,No,44,No,Fiber optic,Two year,92.88,4069.6,0
+CUST1445,Male,0,No,Yes,11,Yes,Fiber optic,Month-to-month,52.35,592.08,1
+CUST1446,Male,0,No,Yes,66,No,Fiber optic,Month-to-month,86.51,5734.84,1
+CUST1447,Female,0,No,Yes,47,Yes,DSL,Month-to-month,75.66,3587.21,1
+CUST1448,Male,0,No,No,3,Yes,DSL,Month-to-month,54.27,207.38,0
+CUST1449,Female,0,Yes,No,30,Yes,None,Two year,33.46,985.09,0
+CUST1450,Female,0,No,No,21,Yes,Fiber optic,Month-to-month,29.44,654.09,0
+CUST1451,Female,0,Yes,No,28,Yes,Fiber optic,Month-to-month,103.15,2851.37,1
+CUST1452,Female,0,Yes,No,62,Yes,DSL,One year,111.84,6954.58,0
+CUST1453,Female,0,Yes,No,33,Yes,DSL,Month-to-month,84.98,2828.54,1
+CUST1454,Male,0,No,No,35,No,Fiber optic,Month-to-month,30.34,1079.67,1
+CUST1455,Male,1,No,Yes,52,Yes,Fiber optic,Month-to-month,60.2,3105.63,1
+CUST1456,Female,0,No,No,34,Yes,Fiber optic,Month-to-month,92.89,3195.56,1
+CUST1457,Female,1,Yes,Yes,41,Yes,Fiber optic,Two year,97.98,3984.07,0
+CUST1458,Male,0,Yes,No,51,Yes,Fiber optic,One year,31.82,1578.18,0
+CUST1459,Male,0,No,No,47,Yes,DSL,Month-to-month,20.0,961.75,0
+CUST1460,Female,0,Yes,Yes,58,Yes,Fiber optic,One year,91.21,5287.73,1
+CUST1461,Male,0,No,Yes,57,Yes,Fiber optic,Month-to-month,55.66,3207.53,1
+CUST1462,Female,0,Yes,No,23,Yes,Fiber optic,Month-to-month,45.45,1033.69,0
+CUST1463,Male,0,No,No,48,Yes,Fiber optic,Month-to-month,21.29,988.75,0
+CUST1464,Female,0,No,Yes,22,Yes,None,Month-to-month,74.03,1662.3,1
+CUST1465,Male,1,Yes,No,17,No,DSL,Month-to-month,105.12,1791.93,0
+CUST1466,Female,1,Yes,Yes,69,Yes,Fiber optic,One year,115.76,7956.36,0
+CUST1467,Male,1,No,No,11,Yes,DSL,Two year,76.57,864.31,0
+CUST1468,Male,0,No,No,15,Yes,Fiber optic,Month-to-month,71.45,1072.86,0
+CUST1469,Female,0,Yes,Yes,35,No,DSL,Month-to-month,28.51,1008.28,0
+CUST1470,Male,1,No,Yes,33,Yes,DSL,Month-to-month,74.89,2467.46,0
+CUST1471,Female,0,Yes,Yes,16,Yes,Fiber optic,Month-to-month,58.0,960.87,1
+CUST1472,Male,0,Yes,No,34,Yes,DSL,Month-to-month,80.71,2777.1,0
+CUST1473,Female,0,No,Yes,66,Yes,Fiber optic,Month-to-month,58.87,3906.36,1
+CUST1474,Male,0,Yes,No,40,Yes,None,One year,44.03,1721.74,0
+CUST1475,Female,1,No,Yes,28,Yes,DSL,Month-to-month,29.5,859.89,0
+CUST1476,Male,0,Yes,No,47,Yes,Fiber optic,Month-to-month,51.49,2437.13,0
+CUST1477,Female,0,Yes,No,39,Yes,Fiber optic,Month-to-month,29.66,1176.44,1
+CUST1478,Male,0,No,No,70,Yes,Fiber optic,Month-to-month,37.69,2624.6,0
+CUST1479,Female,0,Yes,No,20,Yes,DSL,Month-to-month,118.73,2412.53,0
+CUST1480,Female,0,No,No,1,Yes,DSL,One year,64.41,86.95,0
+CUST1481,Female,1,Yes,No,72,Yes,DSL,Month-to-month,73.19,5230.94,0
+CUST1482,Male,0,Yes,No,63,No,DSL,One year,107.36,6754.46,0
+CUST1483,Female,0,Yes,No,67,Yes,DSL,Month-to-month,119.56,8049.16,1
+CUST1484,Male,0,No,Yes,4,Yes,Fiber optic,Month-to-month,78.27,267.8,0
+CUST1485,Female,1,Yes,No,58,Yes,Fiber optic,Month-to-month,101.25,5918.64,0
+CUST1486,Male,0,No,No,25,Yes,Fiber optic,One year,52.69,1335.17,0
+CUST1487,Female,1,No,Yes,47,Yes,Fiber optic,Month-to-month,50.57,2389.93,1
+CUST1488,Male,0,No,No,38,Yes,DSL,One year,60.27,2267.32,0
+CUST1489,Male,0,Yes,No,15,Yes,DSL,Month-to-month,87.25,1283.63,0
+CUST1490,Female,0,No,No,63,Yes,DSL,One year,88.22,5602.07,0
+CUST1491,Male,0,No,No,21,Yes,DSL,Month-to-month,51.52,1061.75,0
+CUST1492,Male,0,No,No,57,Yes,Fiber optic,One year,33.32,1926.79,0
+CUST1493,Female,0,No,Yes,53,Yes,Fiber optic,Month-to-month,83.24,4401.03,1
+CUST1494,Male,0,No,No,46,Yes,DSL,Two year,32.83,1474.11,0
+CUST1495,Male,1,No,No,14,Yes,DSL,Month-to-month,77.85,1040.97,1
+CUST1496,Male,0,Yes,Yes,17,Yes,Fiber optic,Month-to-month,89.34,1523.21,0
+CUST1497,Female,0,Yes,Yes,39,Yes,Fiber optic,Month-to-month,90.06,3559.92,0
+CUST1498,Male,1,No,No,9,Yes,DSL,One year,95.35,845.06,0
+CUST1499,Female,0,No,Yes,6,Yes,None,Month-to-month,107.29,629.46,0
